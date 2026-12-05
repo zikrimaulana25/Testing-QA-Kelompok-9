@@ -15,7 +15,7 @@ Proyek pengujian perangkat lunak untuk memenuhi tugas mata kuliah Testing dan QA
 | Sheril Lestari | 231011400502 |
 | Wildan Az Zikri Taufik | 231011403588 |
 | Yoga Zahrudin | NIM |
-| Zikri Maulana | NIM |
+| Zikri Maulana | 231011401727 |
 | Status izin | pemilik	Izin pengujian diberikan 03/12/2026 via WhatsApp; akses source code menunggu jawaban |
 
 Peta repo
